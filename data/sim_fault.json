@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "command": "Z_MOVE",
+  "mode": "nack",
+  "error": "ERR_Z_TIMEOUT",
+  "fail_once": true
+}

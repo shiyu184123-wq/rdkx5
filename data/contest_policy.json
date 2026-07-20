@@ -1,0 +1,9 @@
+{
+  "max_items": 12,
+  "max_boxes": 6,
+  "skip_unknown_color": true,
+  "skip_low_color_score": true,
+  "min_color_score": 0.3,
+  "stop_when_no_box": false,
+  "stop_on_hardware_error": true
+}

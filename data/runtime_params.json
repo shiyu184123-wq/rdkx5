@@ -1,0 +1,8 @@
+{
+  "safe_z": 0,
+  "pick_z": 45,
+  "claw_open_angle": 30,
+  "claw_close_angle": 150,
+  "motion_timeout_s": 3.0,
+  "servo_timeout_s": 1.0
+}

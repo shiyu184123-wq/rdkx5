@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime output
+logs/
+.pytest_cache/
+
+# Local IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large model / dataset artifacts
+*.pt
+*.onnx
+*.engine
+*.hbm
+*.bin
+*.mp4
+*.avi
+*.mov
+runs/
+datasets/
+dataset/
